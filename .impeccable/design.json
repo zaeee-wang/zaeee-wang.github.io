@@ -1,0 +1,563 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-01T06:09:00.840Z",
+  "title": "Design System: Jae Wang Lee Portfolio",
+  "extensions": {
+    "colorMeta": {
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "rgb(var(--paper))",
+        "hex": "#FCFCFB",
+        "oklch": "oklch(99.1% 0.001 106.4)",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#252525",
+          "#424241",
+          "#616160",
+          "#828281",
+          "#A5A5A4",
+          "#C9C9C8",
+          "#EEEEEE"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "rgb(var(--ink))",
+        "hex": "#141416",
+        "oklch": "oklch(19.2% 0.004 286.0)",
+        "tonalRamp": [
+          "#0B0B0C",
+          "#252526",
+          "#424244",
+          "#616163",
+          "#828284",
+          "#A5A5A7",
+          "#C9C9CA",
+          "#EEEEEF"
+        ]
+      },
+      "text": {
+        "role": "neutral",
+        "displayName": "Body Graphite",
+        "canonical": "rgb(var(--text))",
+        "hex": "#2E2E32",
+        "oklch": "oklch(30.3% 0.007 286.0)",
+        "tonalRamp": [
+          "#0B0B0C",
+          "#252527",
+          "#414245",
+          "#616165",
+          "#828286",
+          "#A4A4A8",
+          "#C9C9CB",
+          "#EEEEEF"
+        ]
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Pencil Gray",
+        "canonical": "rgb(var(--muted))",
+        "hex": "#686870",
+        "oklch": "oklch(52.0% 0.012 286.0)",
+        "tonalRamp": [
+          "#0B0B0D",
+          "#252529",
+          "#414148",
+          "#606068",
+          "#818189",
+          "#A4A4AB",
+          "#C8C9CD",
+          "#EEEEF0"
+        ]
+      },
+      "rule": {
+        "role": "neutral",
+        "displayName": "Hairline",
+        "canonical": "rgb(var(--rule))",
+        "hex": "#E4E4E7",
+        "oklch": "oklch(92.0% 0.004 286.3)",
+        "tonalRamp": [
+          "#0B0B0C",
+          "#252526",
+          "#424244",
+          "#616163",
+          "#828285",
+          "#A5A5A7",
+          "#C9C9CA",
+          "#EEEEEF"
+        ]
+      },
+      "rule-strong": {
+        "role": "neutral",
+        "displayName": "Strong Hairline",
+        "canonical": "rgb(var(--rule-strong))",
+        "hex": "#BABAC0",
+        "oklch": "oklch(79.1% 0.008 286.2)",
+        "tonalRamp": [
+          "#0B0B0C",
+          "#252528",
+          "#414146",
+          "#616166",
+          "#828287",
+          "#A4A4A9",
+          "#C9C9CC",
+          "#EEEEEF"
+        ]
+      },
+      "accent": {
+        "role": "primary",
+        "displayName": "Resume Indigo",
+        "canonical": "rgb(var(--accent))",
+        "hex": "#3A3EC9",
+        "oklch": "oklch(45.9% 0.209 273.3)",
+        "tonalRamp": [
+          "#050627",
+          "#161365",
+          "#2A2AA1",
+          "#424AD4",
+          "#5F71F8",
+          "#889DFF",
+          "#B8C6FE",
+          "#E9EEFE"
+        ]
+      },
+      "card": {
+        "role": "neutral",
+        "displayName": "Card White",
+        "canonical": "rgb(var(--card))",
+        "hex": "#FFFFFF",
+        "oklch": "oklch(100.0% 0.000 89.9)",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#252525",
+          "#424242",
+          "#616161",
+          "#828282",
+          "#A5A5A5",
+          "#C9C9C9",
+          "#EEEEEE"
+        ]
+      },
+      "paper-dark": {
+        "role": "neutral",
+        "displayName": "Paper (dark theme)",
+        "canonical": "rgb(var(--paper)) under :root[data-theme='dark']",
+        "hex": "#0B0B0C",
+        "oklch": "oklch(15.0% 0.002 286.1)",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#252526",
+          "#424243",
+          "#616162",
+          "#828283",
+          "#A5A5A6",
+          "#C9C9CA",
+          "#EEEEEF"
+        ]
+      },
+      "ink-dark": {
+        "role": "neutral",
+        "displayName": "Ink (dark theme)",
+        "canonical": "rgb(var(--ink)) under :root[data-theme='dark']",
+        "hex": "#F4F4F5",
+        "oklch": "oklch(96.7% 0.001 286.4)",
+        "tonalRamp": [
+          "#0B0B0B",
+          "#252525",
+          "#424242",
+          "#616162",
+          "#828283",
+          "#A5A5A6",
+          "#C9C9C9",
+          "#EEEEEE"
+        ]
+      },
+      "text-dark": {
+        "role": "neutral",
+        "displayName": "Body Graphite (dark theme)",
+        "canonical": "rgb(var(--text)) under :root[data-theme='dark']",
+        "hex": "#D4D4D8",
+        "oklch": "oklch(87.1% 0.005 286.3)",
+        "tonalRamp": [
+          "#0B0B0C",
+          "#252527",
+          "#424244",
+          "#616164",
+          "#828285",
+          "#A5A5A8",
+          "#C9C9CB",
+          "#EEEEEF"
+        ]
+      },
+      "muted-dark": {
+        "role": "neutral",
+        "displayName": "Pencil Gray (dark theme)",
+        "canonical": "rgb(var(--muted)) under :root[data-theme='dark']",
+        "hex": "#92929A",
+        "oklch": "oklch(66.3% 0.012 286.1)",
+        "tonalRamp": [
+          "#0B0B0D",
+          "#252529",
+          "#414147",
+          "#606068",
+          "#818189",
+          "#A4A4AB",
+          "#C9C9CD",
+          "#EEEEF0"
+        ]
+      },
+      "rule-dark": {
+        "role": "neutral",
+        "displayName": "Hairline (dark theme)",
+        "canonical": "rgb(var(--rule)) under :root[data-theme='dark']",
+        "hex": "#26262A",
+        "oklch": "oklch(27.0% 0.007 285.9)",
+        "tonalRamp": [
+          "#0B0B0C",
+          "#252527",
+          "#414145",
+          "#616165",
+          "#828286",
+          "#A4A4A9",
+          "#C9C9CB",
+          "#EEEEEF"
+        ]
+      },
+      "rule-strong-dark": {
+        "role": "neutral",
+        "displayName": "Strong Hairline (dark theme)",
+        "canonical": "rgb(var(--rule-strong)) under :root[data-theme='dark']",
+        "hex": "#54545C",
+        "oklch": "oklch(44.9% 0.013 285.9)",
+        "tonalRamp": [
+          "#0B0B0D",
+          "#252529",
+          "#414148",
+          "#606068",
+          "#81818A",
+          "#A4A4AB",
+          "#C8C8CD",
+          "#EEEEF0"
+        ]
+      },
+      "accent-dark": {
+        "role": "primary",
+        "displayName": "Resume Indigo (dark theme)",
+        "canonical": "rgb(var(--accent)) under :root[data-theme='dark']",
+        "hex": "#A0A6FF",
+        "oklch": "oklch(75.6% 0.127 279.9)",
+        "tonalRamp": [
+          "#08081C",
+          "#1F1E4C",
+          "#38387C",
+          "#5556A7",
+          "#7579CA",
+          "#989EE4",
+          "#C0C5F4",
+          "#EBEDFD"
+        ]
+      },
+      "card-dark": {
+        "role": "neutral",
+        "displayName": "Card White (dark theme)",
+        "canonical": "rgb(var(--card)) under :root[data-theme='dark']",
+        "hex": "#131315",
+        "oklch": "oklch(18.8% 0.004 286.0)",
+        "tonalRamp": [
+          "#0B0B0C",
+          "#252526",
+          "#424244",
+          "#616163",
+          "#828285",
+          "#A5A5A7",
+          "#C9C9CA",
+          "#EEEEEF"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Display",
+        "purpose": "Hero name, two stacked lines (ink over muted). Hero only. Korean span tracks at -0.02em."
+      },
+      "headline": {
+        "displayName": "Page Title",
+        "purpose": "Top of each tab. Korean tracks at -0.02em."
+      },
+      "title": {
+        "displayName": "Section Label",
+        "purpose": "Label column heading, sticky at 8rem from 768px."
+      },
+      "title-dialog": {
+        "displayName": "Dialog Title",
+        "purpose": "Entry title in the detail dialog."
+      },
+      "title-card": {
+        "displayName": "Card Title",
+        "purpose": "Card and plain-entry titles; 1.375rem on wide experience cards."
+      },
+      "lede": {
+        "displayName": "Lede",
+        "purpose": "Hero role line; 1.125rem on phones."
+      },
+      "body": {
+        "displayName": "Body",
+        "purpose": "Running text and dialog bullets; word-break keep-all."
+      },
+      "body-sm": {
+        "displayName": "Body Small",
+        "purpose": "Meta lines in plain entries and the dialog, contact rows, card briefs."
+      },
+      "meta": {
+        "displayName": "Meta",
+        "purpose": "Card period and place (tabular), italic tag lines, chips, footer."
+      },
+      "tab": {
+        "displayName": "Tab",
+        "purpose": "Navigation tabs; 600 when current; 0.875rem in the mobile strip."
+      },
+      "button": {
+        "displayName": "Button",
+        "purpose": "Pill buttons and View details."
+      },
+      "label": {
+        "displayName": "Label",
+        "purpose": "EN / KO language toggle."
+      },
+      "figure": {
+        "displayName": "Figure",
+        "purpose": "Key figures inside text, in the accent colour."
+      }
+    },
+    "shadows": [
+      {
+        "name": "card-lift",
+        "value": "0 12px 32px -18px rgb(0 0 0 / 0.25)",
+        "purpose": "Card hover only, with a 2px rise and a strong-hairline border."
+      },
+      {
+        "name": "tab-active",
+        "value": "inset 0 -2px 0 rgb(var(--ink))",
+        "purpose": "Underline under the current tab along the nav edge."
+      },
+      {
+        "name": "nav-glass",
+        "value": "background: rgb(var(--paper) / 0.9); backdrop-filter: blur(12px)",
+        "purpose": "Fixed nav bar and mobile tab strip."
+      },
+      {
+        "name": "close-glass",
+        "value": "background: rgb(var(--paper) / 0.8); backdrop-filter: blur(8px)",
+        "purpose": "Dialog close button over the photograph."
+      },
+      {
+        "name": "dialog-backdrop",
+        "value": "background: rgb(0 0 0 / 0.45); backdrop-filter: blur(4px)",
+        "purpose": "Behind the modal detail dialog."
+      },
+      {
+        "name": "hero-grain",
+        "value": "SVG feTurbulence fractalNoise (baseFrequency 0.85, 2 octaves), 220px tile; opacity 0.07 multiply (light), 0.09 screen (dark)",
+        "purpose": "Texture over the hero band only."
+      },
+      {
+        "name": "focus-ring",
+        "value": "outline: 2px solid rgb(var(--accent)); outline-offset: 3px; border-radius: 2px",
+        "purpose": "Global :focus-visible."
+      }
+    ],
+    "motion": [
+      {
+        "name": "ease-expo-out",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Entrances, card lift, photo scale, dialog open, helix fade-in."
+      },
+      {
+        "name": "state",
+        "value": "160ms ease",
+        "purpose": "Colour, underline and button transform changes."
+      },
+      {
+        "name": "tab-underline",
+        "value": "200ms ease",
+        "purpose": "Active tab box-shadow."
+      },
+      {
+        "name": "theme-switch",
+        "value": "240ms ease",
+        "purpose": "Body background and colour crossfade on theme change."
+      },
+      {
+        "name": "card-lift",
+        "value": "transform 260ms cubic-bezier(0.16, 1, 0.3, 1); border-color 200ms ease; box-shadow 260ms ease",
+        "purpose": "Card hover rise of 2px."
+      },
+      {
+        "name": "photo-reveal",
+        "value": "filter 500ms ease; transform 700ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Grayscale to colour and 1.03 scale on card hover."
+      },
+      {
+        "name": "hero-enter",
+        "value": "1100ms cubic-bezier(0.16, 1, 0.3, 1); from opacity 0, translateY(14px), blur(8px); delays 0 / 120ms / 160ms",
+        "purpose": "The only entrance on the site."
+      },
+      {
+        "name": "dialog-in",
+        "value": "420ms cubic-bezier(0.16, 1, 0.3, 1); from opacity 0, translateY(16px) scale(0.985)",
+        "purpose": "Detail dialog open."
+      },
+      {
+        "name": "helix-fade",
+        "value": "opacity 1200ms cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Canvas appears once its first frame renders."
+      },
+      {
+        "name": "helix-dynamics",
+        "value": "spin-in velocity 3.2 rad/s decaying to 0.2 rad/s idle; drag inertia; attitude returns x0.96 per frame; base-pair heat 1 (neighbours 0.55) decaying x0.95 per frame",
+        "purpose": "Chrome helix interaction. Reduced motion: velocity and idle 0."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "sm",
+        "value": "640px"
+      },
+      {
+        "name": "md",
+        "value": "768px"
+      },
+      {
+        "name": "lg",
+        "value": "1024px"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Solid Button",
+      "kind": "button",
+      "refersTo": "button-solid",
+      "description": "Primary hero action: ink pill that turns indigo on hover.",
+      "html": "<a class=\"ds-btn-solid\" href=\"#projects\">See projects <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"m12 5 7 7-7 7\"/></svg></a>",
+      "css": ".ds-btn-solid { display: inline-flex; min-height: 2.75rem; align-items: center; gap: 0.5rem; border-radius: 999px; padding: 0 1.25rem; font-family: Inter, 'Noto Sans KR', 'Malgun Gothic', system-ui, sans-serif; font-size: 0.9375rem; font-weight: 600; text-decoration: none; cursor: pointer; transition: transform 160ms ease, background-color 160ms ease, color 160ms ease, border-color 160ms ease; } .ds-btn-solid:hover { transform: translateY(-1px); } .ds-btn-solid:active { transform: translateY(1px); } .ds-btn-solid:focus-visible { outline: 2px solid rgb(var(--accent, 58 62 201)); outline-offset: 3px; } .ds-btn-solid { border: 0; background: rgb(var(--ink, 20 20 22)); color: rgb(var(--paper, 252 252 251)); } .ds-btn-solid:hover { background: rgb(var(--accent, 58 62 201)); }"
+    },
+    {
+      "name": "Line Button",
+      "kind": "button",
+      "refersTo": "button-line",
+      "description": "Secondary hero action: paper pill with a strong hairline that firms to ink on hover.",
+      "html": "<a class=\"ds-btn-line\" href=\"mailto:\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"16\" height=\"16\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><rect width=\"20\" height=\"16\" x=\"2\" y=\"4\" rx=\"2\"/><path d=\"m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7\"/></svg> Email</a>",
+      "css": ".ds-btn-line { display: inline-flex; min-height: 2.75rem; align-items: center; gap: 0.5rem; border-radius: 999px; padding: 0 1.25rem; font-family: Inter, 'Noto Sans KR', 'Malgun Gothic', system-ui, sans-serif; font-size: 0.9375rem; font-weight: 600; text-decoration: none; cursor: pointer; transition: transform 160ms ease, background-color 160ms ease, color 160ms ease, border-color 160ms ease; } .ds-btn-line:hover { transform: translateY(-1px); } .ds-btn-line:active { transform: translateY(1px); } .ds-btn-line:focus-visible { outline: 2px solid rgb(var(--accent, 58 62 201)); outline-offset: 3px; } .ds-btn-line { border: 1px solid rgb(var(--rule-strong, 186 186 192)); background: rgb(var(--paper, 252 252 251)); color: rgb(var(--ink, 20 20 22)); } .ds-btn-line:hover { border-color: rgb(var(--ink, 20 20 22)); }"
+    },
+    {
+      "name": "Navigation Bar",
+      "kind": "nav",
+      "refersTo": "nav-bar",
+      "description": "Fixed translucent bar: name, tabs with an inset ink underline on the current one, EN / KO toggle, theme toggle.",
+      "html": "<nav class=\"ds-nav\" aria-label=\"Primary\"><a class=\"ds-nav-brand\" href=\"#overview\">Jae Wang Lee</a><ul class=\"ds-nav-tabs\"><li><a class=\"ds-tab\" href=\"#overview\" aria-current=\"page\">Overview</a></li><li><a class=\"ds-tab\" href=\"#experience\">Experience</a></li><li><a class=\"ds-tab\" href=\"#projects\">Projects</a></li><li><a class=\"ds-tab\" href=\"#papers\">Papers &amp; Awards</a></li></ul><div class=\"ds-nav-end\"><button class=\"ds-lang\" type=\"button\" aria-pressed=\"true\">EN</button><span class=\"ds-lang-sep\" aria-hidden=\"true\">/</span><button class=\"ds-lang\" type=\"button\" aria-pressed=\"false\">KO</button><button class=\"ds-theme\" type=\"button\" aria-label=\"Switch to dark theme\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"17\" height=\"17\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z\"/></svg></button></div></nav>",
+      "css": ".ds-nav { display: flex; height: 3.5rem; align-items: center; justify-content: space-between; gap: 1rem; padding: 0 1.5rem; border-bottom: 1px solid rgb(var(--rule, 228 228 231)); background: rgb(var(--paper, 252 252 251) / 0.9); backdrop-filter: blur(12px); font-family: Inter, 'Noto Sans KR', 'Malgun Gothic', system-ui, sans-serif; } .ds-nav-brand { font-weight: 800; letter-spacing: -0.02em; color: rgb(var(--ink, 20 20 22)); text-decoration: none; } .ds-nav-tabs { display: flex; height: 100%; gap: 1.75rem; margin: 0; padding: 0; list-style: none; } .ds-tab { display: inline-flex; height: 100%; align-items: center; font-size: 0.9375rem; font-weight: 500; color: rgb(var(--muted, 104 104 112)); text-decoration: none; white-space: nowrap; transition: color 160ms ease, box-shadow 200ms ease; } .ds-tab:hover { color: rgb(var(--ink, 20 20 22)); } .ds-tab[aria-current='page'] { color: rgb(var(--ink, 20 20 22)); font-weight: 600; box-shadow: inset 0 -2px 0 rgb(var(--ink, 20 20 22)); } .ds-tab:focus-visible { outline: 2px solid rgb(var(--accent, 58 62 201)); outline-offset: 3px; } .ds-nav-end { display: flex; align-items: center; font-size: 0.8125rem; font-weight: 600; } .ds-lang { min-height: 2.5rem; padding: 0 0.375rem; border: 0; background: none; font: inherit; letter-spacing: 0.06em; color: rgb(var(--muted, 104 104 112)); cursor: pointer; transition: color 160ms ease; } .ds-lang:hover, .ds-lang[aria-pressed='true'] { color: rgb(var(--ink, 20 20 22)); } .ds-lang-sep { color: rgb(var(--rule-strong, 186 186 192)); } .ds-theme { display: grid; width: 2.5rem; height: 2.5rem; margin-left: 0.25rem; place-items: center; border: 0; background: none; color: rgb(var(--text, 46 46 50)); cursor: pointer; transition: color 160ms ease; } .ds-theme:hover { color: rgb(var(--ink, 20 20 22)); } .ds-lang:focus-visible { outline: 2px solid rgb(var(--accent, 58 62 201)); outline-offset: 3px; } .ds-theme:focus-visible { outline: 2px solid rgb(var(--accent, 58 62 201)); outline-offset: 3px; }"
+    },
+    {
+      "name": "Brief Card",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "Hairline card: grayscale photo that takes colour on hover, tabular meta, title, one-line brief, indigo figures, italic tags, View details.",
+      "html": "<article class=\"ds-card\"><div class=\"ds-card-photo\"><div class=\"ds-card-img\"></div></div><div class=\"ds-card-body\"><p class=\"ds-card-meta\"><span>Oct. 2026</span><span>Ajou University</span></p><h3 class=\"ds-card-title\">StillYours: Confidential GPU Training for Hospital Data</h3><p class=\"ds-card-brief\">Lets hospitals train models on external GPUs without exposing data to the cloud operator.</p><ul class=\"ds-card-figures\"><li><span aria-hidden=\"true\">–</span><span><mark>3rd place</mark>, 2026 Medical AI Startup Competition</span></li><li><span aria-hidden=\"true\">–</span><span>Weights <mark>bit-identical</mark> to in-hospital training</span></li></ul><p class=\"ds-card-tags\">Confidential Computing · HPKE / ML-KEM · RMIA</p><button class=\"ds-card-details\" type=\"button\" aria-haspopup=\"dialog\">View details <svg xmlns=\"http://www.w3.org/2000/svg\" width=\"15\" height=\"15\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M5 12h14\"/><path d=\"m12 5 7 7-7 7\"/></svg></button></div></article>",
+      "css": ".ds-card { display: flex; flex-direction: column; max-width: 26rem; overflow: hidden; border: 1px solid rgb(var(--rule, 228 228 231)); border-radius: 0.75rem; background: rgb(var(--card, 255 255 255)); color: rgb(var(--text, 46 46 50)); font-family: Inter, 'Noto Sans KR', 'Malgun Gothic', system-ui, sans-serif; font-size: 1rem; line-height: 1.65; transition: transform 260ms cubic-bezier(0.16, 1, 0.3, 1), border-color 200ms ease, box-shadow 260ms ease; } .ds-card:hover { transform: translateY(-2px); border-color: rgb(var(--rule-strong, 186 186 192)); box-shadow: 0 12px 32px -18px rgb(0 0 0 / 0.25); } .ds-card-photo { aspect-ratio: 16 / 10; overflow: hidden; background: rgb(var(--rule, 228 228 231)); } .ds-card-img { width: 100%; height: 100%; background: radial-gradient(circle at 30% 40%, #5fb3b3, transparent 55%), radial-gradient(circle at 75% 60%, #2f6f8f, transparent 60%), #0e1a22; filter: grayscale(1) contrast(1.04); transition: filter 500ms ease, transform 700ms cubic-bezier(0.16, 1, 0.3, 1); } .ds-card:hover .ds-card-img { filter: none; transform: scale(1.03); } .ds-card-body { display: flex; flex-direction: column; padding: 1.25rem; } .ds-card-meta { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 1rem; margin: 0; font-size: 0.8125rem; color: rgb(var(--muted, 104 104 112)); font-variant-numeric: tabular-nums; } .ds-card-title { margin: 0.375rem 0 0; font-size: 1.0625rem; font-weight: 700; line-height: 1.375; letter-spacing: -0.015em; color: rgb(var(--ink, 20 20 22)); } .ds-card-brief { margin: 0.75rem 0 0; font-size: 0.9375rem; } .ds-card-figures { margin: 0.75rem 0 0; padding: 0; list-style: none; font-size: 0.875rem; } .ds-card-figures li { display: grid; grid-template-columns: 1rem minmax(0, 1fr); } .ds-card-figures li > span:first-child { color: rgb(var(--muted, 104 104 112)); } .ds-card-figures mark { background: none; color: rgb(var(--accent, 58 62 201)); font-weight: 600; font-variant-numeric: tabular-nums; } .ds-card-tags { margin: 1rem 0 0; font-size: 0.8125rem; font-style: italic; color: rgb(var(--muted, 104 104 112)); } .ds-card-details { display: inline-flex; align-self: flex-start; min-height: 2.5rem; align-items: center; gap: 0.375rem; margin-top: 1.25rem; padding: 0; border: 0; background: none; font: inherit; font-size: 0.875rem; font-weight: 600; color: rgb(var(--ink, 20 20 22)); cursor: pointer; } .ds-card-details svg { transition: transform 160ms ease; } .ds-card-details:hover { color: rgb(var(--accent, 58 62 201)); } .ds-card-details:hover svg { transform: translateX(3px); } .ds-card-details:focus-visible { outline: 2px solid rgb(var(--accent, 58 62 201)); outline-offset: 3px; } @media (prefers-reduced-motion: reduce) { .ds-card, .ds-card-img, .ds-card:hover .ds-card-img { transition: none; transform: none; } }"
+    },
+    {
+      "name": "Chip",
+      "kind": "chip",
+      "refersTo": "chip",
+      "description": "Static pill for skill items, split from the resume lists.",
+      "html": "<span class=\"ds-chip\">Python</span><span class=\"ds-chip\">PyTorch</span><span class=\"ds-chip\">vLLM</span><span class=\"ds-chip\">Activation patching</span>",
+      "css": ".ds-chip { display: inline-block; margin: 0 0.375rem 0.375rem 0; border: 1px solid rgb(var(--rule, 228 228 231)); border-radius: 999px; padding: 0.2rem 0.7rem; font-family: Inter, 'Noto Sans KR', 'Malgun Gothic', system-ui, sans-serif; font-size: 0.8125rem; line-height: 1.5; color: rgb(var(--text, 46 46 50)); background: rgb(var(--card, 255 255 255)); }"
+    },
+    {
+      "name": "Detail Dialog",
+      "kind": "custom",
+      "refersTo": "dialog",
+      "description": "The full resume entry in a native modal dialog: colour photograph, title with period, meta line, dash bullets, round close button.",
+      "html": "<div class=\"ds-dialog\" role=\"dialog\" aria-labelledby=\"ds-dialog-h\"><button class=\"ds-dialog-close\" type=\"button\" aria-label=\"Close\"><svg xmlns=\"http://www.w3.org/2000/svg\" width=\"18\" height=\"18\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M18 6 6 18\"/><path d=\"m6 6 12 12\"/></svg></button><div class=\"ds-dialog-img\"></div><div class=\"ds-dialog-body\"><div class=\"ds-dialog-head\"><h2 id=\"ds-dialog-h\">StillYours: Confidential GPU Training for Hospital Data</h2><p class=\"ds-dialog-period\">Oct. 2026</p></div><p class=\"ds-dialog-meta\">Confidential Computing, RMIA</p><ul class=\"ds-dialog-bullets\"><li><span aria-hidden=\"true\">–</span><p><a class=\"ds-dialog-link\" href=\"#\">3rd place, 2026 Medical AI Startup Competition</a>; <strong>team lead and presenter</strong> (team of 3).</p></li><li><span aria-hidden=\"true\">–</span><p>Designed a <strong>five-layer pipeline</strong>: in-hospital pseudonymization, ciphertext-only cloud storage, attestation-gated key release.</p></li></ul></div></div>",
+      "css": ".ds-dialog { position: relative; width: min(48rem, calc(100% - 2rem)); overflow: hidden; border: 1px solid rgb(var(--rule, 228 228 231)); border-radius: 1rem; background: rgb(var(--paper, 252 252 251)); color: rgb(var(--text, 46 46 50)); font-family: Inter, 'Noto Sans KR', 'Malgun Gothic', system-ui, sans-serif; font-size: 1rem; line-height: 1.65; animation: ds-detail-in 420ms cubic-bezier(0.16, 1, 0.3, 1); } @keyframes ds-detail-in { from { opacity: 0; transform: translateY(16px) scale(0.985); } } .ds-dialog-close { position: absolute; top: 0.75rem; right: 0.75rem; display: grid; width: 2.5rem; height: 2.5rem; place-items: center; border: 0; border-radius: 999px; background: rgb(var(--paper, 252 252 251) / 0.8); backdrop-filter: blur(8px); color: rgb(var(--ink, 20 20 22)); cursor: pointer; transition: color 150ms ease; } .ds-dialog-close:hover { color: rgb(var(--accent, 58 62 201)); } .ds-dialog-close:focus-visible { outline: 2px solid rgb(var(--accent, 58 62 201)); outline-offset: 3px; } .ds-dialog-img { aspect-ratio: 21 / 9; background: radial-gradient(circle at 30% 40%, #5fb3b3, transparent 55%), radial-gradient(circle at 75% 60%, #2f6f8f, transparent 60%), #0e1a22; } .ds-dialog-body { padding: 1.5rem; } .ds-dialog-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 0.25rem 1.5rem; } .ds-dialog-head h2 { margin: 0; font-size: 1.5rem; font-weight: 700; line-height: 1.25; letter-spacing: -0.02em; color: rgb(var(--ink, 20 20 22)); } .ds-dialog-period { margin: 0; font-size: 0.9375rem; color: rgb(var(--muted, 104 104 112)); font-variant-numeric: tabular-nums; } .ds-dialog-meta { margin: 0.25rem 0 0; font-size: 0.9375rem; font-style: italic; color: rgb(var(--muted, 104 104 112)); } .ds-dialog-bullets { margin: 1rem 0 0; padding: 0; list-style: none; } .ds-dialog-bullets li { display: grid; grid-template-columns: 1.25rem minmax(0, 1fr); margin-top: 0.625rem; } .ds-dialog-bullets li > span { color: rgb(var(--muted, 104 104 112)); } .ds-dialog-bullets p { margin: 0; } .ds-dialog-bullets strong { font-weight: 600; color: rgb(var(--ink, 20 20 22)); } .ds-dialog-link { color: rgb(var(--accent, 58 62 201)); text-decoration: underline 1px rgb(var(--accent, 58 62 201) / 0.4); text-underline-offset: 0.22em; transition: text-decoration-color 160ms ease; } .ds-dialog-link:hover { text-decoration-color: currentColor; } .ds-dialog-link:focus-visible { outline: 2px solid rgb(var(--accent, 58 62 201)); outline-offset: 3px; } @media (prefers-reduced-motion: reduce) { .ds-dialog { animation: none; } }"
+    },
+    {
+      "name": "Links and Figures",
+      "kind": "custom",
+      "refersTo": "link-accent",
+      "description": "Prose with indigo figures, an indigo inline link, and a hairline-underlined external link that turns indigo on hover.",
+      "html": "<p class=\"ds-prose\">Level-1 probability rose in <mark class=\"ds-figure\">13/13</mark> open-weight models (mean <mark class=\"ds-figure\">0.17→0.47</mark>). Read the <a class=\"ds-link ds-link-accent\" href=\"#\">arXiv preprint</a> or the code on <a class=\"ds-link\" href=\"#\">GitHub<svg xmlns=\"http://www.w3.org/2000/svg\" width=\"13\" height=\"13\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.75\" stroke-linecap=\"round\" stroke-linejoin=\"round\" aria-hidden=\"true\"><path d=\"M7 7h10v10\"/><path d=\"M7 17 17 7\"/></svg></a>.</p>",
+      "css": ".ds-prose { max-width: 44rem; margin: 0; font-family: Inter, 'Noto Sans KR', 'Malgun Gothic', system-ui, sans-serif; font-size: 1rem; line-height: 1.65; color: rgb(var(--text, 46 46 50)); } .ds-figure { background: none; color: rgb(var(--accent, 58 62 201)); font-weight: 600; font-variant-numeric: tabular-nums; } .ds-link { display: inline-flex; align-items: center; gap: 0.125rem; color: inherit; text-decoration-line: underline; text-decoration-thickness: 1px; text-underline-offset: 0.22em; text-decoration-color: rgb(var(--rule-strong, 186 186 192)); transition: color 160ms ease, text-decoration-color 160ms ease; } .ds-link:hover { color: rgb(var(--accent, 58 62 201)); text-decoration-color: currentColor; } .ds-link-accent { display: inline; color: rgb(var(--accent, 58 62 201)); text-decoration-color: rgb(var(--accent, 58 62 201) / 0.4); } .ds-link:focus-visible { outline: 2px solid rgb(var(--accent, 58 62 201)); outline-offset: 3px; }"
+    }
+  ],
+  "narrative": {
+    "northStar": "Paper and Chrome",
+    "overview": "The site is the resume set as a web page: paper-white ground, ink-black type, gray secondary lines, a label column on the left and the content on the right, hairline rules between sections, bold key phrases and accent-coloured key figures. One object breaks the flatness. On the overview, a liquid-chrome DNA helix, lit by a studio softbox and drawn on a transparent canvas, runs diagonally across the right two thirds of the first viewport and turns under the visitor's hand. Everything else stays document-flat so that the helix is the only thing with weight.\n\nDensity is resume density: compact meta lines in muted gray, tabular dates set against their titles, short dash-led bullet lists. Cards are brief (period, title, one line, one or two figures, a tag line) and the full resume entry is one click away in a native dialog. Colour is withheld: photographs are grayscale until a card is hovered, and indigo is kept for the figures and links a reader is meant to find.\n\nThe system refuses two things the direction named: the dark hero over a grid of identical cards, and a raw resume dump with no hierarchy.",
+    "keyCharacteristics": [
+      "Two materials only: flat paper surfaces with 1px hairlines, and one physically lit chrome object.",
+      "Near-neutral palette with a faint cool cast, one indigo accent, a full light and dark mapping.",
+      "Inter at Black (900) for names and page titles, Inter for text, Noto Sans KR for Hangul.",
+      "Label-column sections inherited from the resume, with sticky labels on desktop.",
+      "Grayscale photographs that take colour on hover; quiet lifts; one hero entrance."
+    ],
+    "rules": [
+      {
+        "name": "The Figure Rule",
+        "body": "At rest, indigo appears only on figures and inline links. Everything else that turns indigo does so because a pointer or keyboard touched it: hover, focus ring, selection, the lit base pair. No heading, icon, border or background is indigo at rest.",
+        "section": "colors"
+      },
+      {
+        "name": "The Two-Step Surface Rule",
+        "body": "There are exactly two surfaces, paper and card, and they differ by one quiet step. No tinted panels, no gradient fills, no second hue.",
+        "section": "colors"
+      },
+      {
+        "name": "The Black Weight Rule",
+        "body": "Weight 900 is reserved for the display name and page titles. Nothing at body or card level goes above 800.",
+        "section": "typography"
+      },
+      {
+        "name": "The Tabular Date Rule",
+        "body": "Periods and dates are set in tabular numerals, in muted gray, pushed to the opposite edge from their title (`justify-between`, wrapping under it on narrow screens), as on the resume.",
+        "section": "typography"
+      },
+      {
+        "name": "The Hangul Tracking Rule",
+        "body": "Display and page titles track at -0.035em in Latin; Korean text relaxes to -0.02em (`:lang(ko)`).",
+        "section": "typography"
+      },
+      {
+        "name": "The Label Column Rule",
+        "body": "Section names live in the left label column, as on the resume. They are never small kickers set above a heading.",
+        "section": "layout"
+      },
+      {
+        "name": "The Flat Until Touched Rule",
+        "body": "Nothing casts a shadow at rest. A shadow is the card's answer to hover, and it goes away with the pointer.",
+        "section": "elevation"
+      }
+    ],
+    "dos": [
+      "Do use colours by role through `rgb(var(--role))` (paper, card, rule, rule-strong, muted, text, ink, accent) so both themes switch together.",
+      "Do mark key figures in indigo at 600 weight with tabular numerals, as the resume does, and keep the rest of the sentence in body graphite.",
+      "Do keep cards brief and put the full resume entry in the detail dialog.",
+      "Do separate sections, card frames and list rows with 1px hairlines.",
+      "Do keep card photographs grayscale at rest and let them take colour on hover.",
+      "Do put dates and periods in muted tabular numerals on the edge opposite their title.",
+      "Do honour reduced motion: no entrance, no dialog animation, no lifts, and a resting helix."
+    ],
+    "donts": [
+      "Don't put indigo on headings, icons, borders or backgrounds at rest; it belongs to figures, prose links and interaction responses.",
+      "Don't add a second hue or tinted surfaces; paper and card are the only two surfaces.",
+      "Don't cast shadows on resting surfaces.",
+      "Don't use weight 900 below page-title level.",
+      "Don't add scroll-triggered fade-ins; the hero entrance is the only one.",
+      "Don't square off buttons or chips, or round cards past 12px.",
+      "Don't let the helix capture the pointer over the text column or block vertical scrolling on touch.",
+      "Don't set section names as small kickers above headings; they belong in the label column."
+    ]
+  }
+}
