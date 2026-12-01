@@ -526,7 +526,7 @@ export default function App() {
           hidden={tab !== 'overview'}
           className="hero relative overflow-hidden pt-[6.25rem] md:flex md:min-h-[100svh] md:items-center md:pt-14"
         >
-          <div className="wrap hero-grid pointer-events-none relative py-10 md:static md:py-24">
+          <div className="edge hero-grid pointer-events-none relative py-10 md:static md:py-24">
             <div className="enter relative z-10 [grid-area:intro]">
               <h1 className="display">
                 <span className="block text-ink">JAE WANG LEE</span>

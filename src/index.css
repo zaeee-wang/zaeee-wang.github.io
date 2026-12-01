@@ -89,13 +89,14 @@
 }
 
 @layer components {
-  /* left-anchored frame: content starts at the browser's left margin at every width */
+  /* nav and hero run edge to edge (hero text at the browser's left margin); tab content is a centred column */
   .edge {
     padding-inline: var(--pad);
   }
   .wrap {
     width: 100%;
-    max-width: calc(96rem + 2 * var(--pad));
+    max-width: calc(88rem + 2 * var(--pad));
+    margin-inline: auto;
     padding-inline: var(--pad);
   }
 
