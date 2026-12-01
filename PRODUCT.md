@@ -40,7 +40,7 @@ Builds LLM agents in which deterministic code, not the model, computes values an
 ## Brand Commitments
 
 - The visual concept follows the resume PDF (JaeWangLee_Resume_minimal_1.pdf): typographic, label column plus content column, hairline section rules, Inter, bold key phrases, accent-colored key figures, right-aligned dates. Pinned by the owner.
-- A 3D DNA helix hero visual (previously a Spline scene). The owner will judge a self-built version against the Spline one before deciding.
+- The hero visual is the owner's Spline DNA scene (chosen over a self-built three.js helix after comparing both), on a black hero.
 - Free Unsplash photographs may be used for project imagery, credited.
 
 ## Evidence on Hand

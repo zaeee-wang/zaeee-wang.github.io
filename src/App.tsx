@@ -1,6 +1,5 @@
 import { createContext, Fragment, useContext, useEffect, useRef, useState, type ReactNode } from 'react'
 import { ArrowRight, ArrowUpRight, Mail, Moon, Sun, X } from 'lucide-react'
-import Helix from './Helix'
 import SkillIcon from './SkillIcon'
 import credits from './credits.json'
 import {
@@ -51,8 +50,10 @@ const imgSrc = (slug?: string) => {
   const p = slug ? photos.get(slug) : undefined
   return p ? `${import.meta.env.BASE_URL}${p.file}` : undefined
 }
-// ponytail: comparison switch for the owner's DNA decision (?spline); delete with <Spline> once decided
-const SPLINE = new URLSearchParams(window.location.search).has('spline')
+const SPLINE_SRC = 'https://unpkg.com/@splinetool/viewer@1.0.9/build/spline-viewer.js'
+// Demo only, at the owner's request: hide the "Built with Spline" badge. Set to false (or credit Spline
+// in the footer) before the public launch; Spline's free plan expects the badge.
+const HIDE_SPLINE_BADGE = true
 
 const save = (key: string, value: string) => {
   try {
@@ -88,17 +89,41 @@ const useT = () => {
 // one dialog for every entry; cards ask for it through this
 const OpenCtx = createContext<(e: Entry) => void>(() => {})
 
+/** The owner's Spline DNA scene. Drag turns it; the wheel always scrolls the page, never zooms the scene. */
 function Spline({ className }: { className: string }) {
+  const ref = useRef<HTMLDivElement>(null)
   useEffect(() => {
-    if (document.querySelector('script[data-spline]')) return
-    const s = document.createElement('script')
-    s.type = 'module'
-    s.src = 'https://unpkg.com/@splinetool/viewer@1.0.9/build/spline-viewer.js'
-    s.dataset.spline = ''
-    document.head.appendChild(s)
+    if (!document.querySelector(`script[src="${SPLINE_SRC}"]`)) {
+      const s = document.createElement('script')
+      s.type = 'module'
+      s.src = SPLINE_SRC
+      document.head.appendChild(s)
+    }
+    const el = ref.current
+    if (!el) return
+    const onWheel = (e: WheelEvent) => {
+      e.preventDefault()
+      e.stopPropagation()
+      window.scrollBy(e.deltaX, e.deltaY)
+    }
+    el.addEventListener('wheel', onWheel, { capture: true, passive: false })
+
+    // the badge lives in the viewer's open shadow root and appears once the scene has loaded
+    let tries = 0
+    const badge = HIDE_SPLINE_BADGE
+      ? window.setInterval(() => {
+          const logo = el.querySelector('spline-viewer')?.shadowRoot?.querySelector<HTMLElement>('#logo')
+          if (logo) logo.style.display = 'none'
+          if (logo || ++tries > 80) window.clearInterval(badge)
+        }, 250)
+      : 0
+    return () => {
+      el.removeEventListener('wheel', onWheel, { capture: true })
+      window.clearInterval(badge)
+    }
   }, [])
   return (
-    <div className={className}>
+    <div ref={ref} className={className}>
       <spline-viewer url="https://prod.spline.design/GinCz5XdizMHBrvQ/scene.splinecode" />
     </div>
   )
@@ -350,7 +375,9 @@ export default function App() {
   const [lang, setLang] = useState<Lang>(() => (document.documentElement.lang === 'ko' ? 'ko' : 'en'))
   const [tab, setTab] = useState<Tab>(() => tabFromHash() ?? 'overview')
   const [active, setActive] = useState<Entry | null>(null)
+  const [onHero, setOnHero] = useState(true)
   const mainRef = useRef<HTMLElement>(null)
+  const navRef = useRef<HTMLElement>(null)
   const t = (l: L) => l[lang]
   const tabLabel = (id: Tab) => ui.nav.find((n) => n.id === id)!.label
 
@@ -378,6 +405,20 @@ export default function App() {
     window.addEventListener('hashchange', onHash)
     return () => window.removeEventListener('hashchange', onHash)
   }, [])
+
+  // while the black hero is under the nav, the nav takes the hero's tokens (no light bar over a black hero)
+  useEffect(() => {
+    const hero = document.getElementById('top')
+    const update = () =>
+      setOnHero(tab === 'overview' && !!hero && hero.getBoundingClientRect().bottom > (navRef.current?.offsetHeight ?? 56))
+    update()
+    window.addEventListener('scroll', update, { passive: true })
+    window.addEventListener('resize', update)
+    return () => {
+      window.removeEventListener('scroll', update)
+      window.removeEventListener('resize', update)
+    }
+  }, [tab])
 
   useEffect(() => {
     document
@@ -429,8 +470,12 @@ export default function App() {
           {t(ui.skip)}
         </a>
 
-        <nav aria-label="Primary" className="fixed inset-x-0 top-0 z-40 border-b border-rule bg-paper/90 backdrop-blur-md">
-          <div className="wrap flex h-14 items-center justify-between gap-4">
+        <nav
+          ref={navRef}
+          aria-label="Primary"
+          className={`site-nav fixed inset-x-0 top-0 z-40 border-b border-rule bg-paper/90 backdrop-blur-md ${onHero ? 'on-dark' : ''}`}
+        >
+          <div className="edge flex h-14 items-center justify-between gap-4">
             <a href="#overview" className="font-extrabold tracking-[-0.02em] text-ink">
               Jae Wang Lee
             </a>
@@ -469,18 +514,17 @@ export default function App() {
             </div>
           </div>
           {/* phones: the tabs as a scrollable strip instead of a hidden menu */}
-          <ul aria-label={t(ui.tabs)} className="tab-strip wrap flex h-11 gap-5 overflow-x-auto border-t border-rule md:hidden">
+          <ul aria-label={t(ui.tabs)} className="tab-strip edge flex h-11 gap-5 overflow-x-auto border-t border-rule md:hidden">
             {tabLinks('h-full text-[0.875rem]')}
           </ul>
         </nav>
 
-        {/* the hero stays mounted so the helix keeps its WebGL context between tabs; hidden off the overview */}
+        {/* the hero stays mounted so the Spline scene loads once; hidden off the overview. Always dark: the scene is. */}
         <header
           id="top"
           hidden={tab !== 'overview'}
           className="hero relative overflow-hidden pt-[6.25rem] md:flex md:min-h-[100svh] md:items-center md:pt-14"
         >
-          <div className="hero-grain" aria-hidden="true" />
           <div className="wrap hero-grid pointer-events-none relative py-10 md:static md:py-24">
             <div className="enter relative z-10 [grid-area:intro]">
               <h1 className="display">
@@ -493,11 +537,7 @@ export default function App() {
               <p className="mt-3 max-w-[30rem] text-[0.9375rem] text-muted md:text-base">{t(ui.thesis)}</p>
             </div>
 
-            {SPLINE ? (
-              <Spline className="helix-slot pointer-events-auto [grid-area:helix]" />
-            ) : (
-              <Helix theme={theme} className="helix-slot pointer-events-auto [grid-area:helix]" />
-            )}
+            <Spline className="spline-slot pointer-events-auto [grid-area:helix]" />
 
             <div className="enter relative z-10 [grid-area:rows]" style={{ animationDelay: '120ms' }}>
               <dl className="grid grid-cols-[5.5rem_minmax(0,1fr)] gap-x-4 gap-y-1.5 text-[0.875rem] leading-relaxed">
@@ -525,11 +565,9 @@ export default function App() {
               </a>
             </div>
           </div>
-          {!SPLINE && (
-            <p className="drag-hint pointer-events-none absolute bottom-6 right-6 hidden text-[0.75rem] text-muted md:right-12 md:block">
-              {t(ui.dragHint)}
-            </p>
-          )}
+          <p className="pointer-events-none absolute bottom-6 left-[var(--pad)] hidden text-[0.75rem] text-muted md:block">
+            {t(ui.dragHint)}
+          </p>
         </header>
 
         <main id="main" ref={mainRef} tabIndex={-1} className={`outline-none ${tab === 'overview' ? '' : 'pt-[6.25rem] md:pt-14'}`}>

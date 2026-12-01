@@ -1,6 +1,6 @@
 ---
 name: Jae Wang Lee Portfolio
-description: The resume as a web page, with a liquid-chrome DNA helix you can turn.
+description: The resume as a web page, opening on a black hero with the owner's Spline DNA scene.
 colors:
   paper: "rgb(252 252 251)"
   card: "rgb(255 255 255)"
@@ -168,16 +168,16 @@ components:
 
 ## Overview
 
-**Creative North Star: "Paper and Chrome"**
+**Creative North Star: "Paper and X-ray"**
 
-The site is the resume set as a web page: paper-white ground, ink-black type, gray secondary lines, a label column on the left and the content on the right, hairline rules between sections, bold key phrases and accent-coloured key figures. One object breaks the flatness. On the overview, a liquid-chrome DNA helix, lit by a studio softbox and drawn on a transparent canvas, runs diagonally across the right two thirds of the first viewport and turns under the visitor's hand. Everything else stays document-flat so that the helix is the only thing with weight.
+The site is the resume set as a web page: paper-white ground, ink-black type, gray secondary lines, a label column on the left and the content on the right, hairline rules between sections, bold key phrases and accent-coloured key figures. One object breaks the flatness. The overview opens on a black hero, in both themes, where the owner's Spline scene (a grainy, X-ray-like DNA helix) fills the right of the first viewport and turns under the visitor's hand. Everything else stays document-flat so that the scene is the only thing with weight.
 
 Density is resume density: compact meta lines in muted gray, tabular dates set against their titles, short dash-led bullet lists. Cards are brief (period, title, one line, one or two figures, a tag line) and the full resume entry is one click away in a native dialog. Colour is withheld: photographs are grayscale until a card is hovered, and indigo is kept for the figures and links a reader is meant to find.
 
 The system refuses two things the direction named: the dark hero over a grid of identical cards, and a raw resume dump with no hierarchy.
 
 **Key Characteristics:**
-- Two materials only: flat paper surfaces with 1px hairlines, and one physically lit chrome object.
+- Two materials only: flat paper surfaces with 1px hairlines, and one black hero holding the Spline scene.
 - Near-neutral palette with a faint cool cast, one indigo accent, a full light and dark mapping.
 - Inter at Black (900) for names and page titles, Inter for text, Noto Sans KR for Hangul.
 - Label-column sections inherited from the resume, with sticky labels on desktop.
@@ -188,7 +188,7 @@ The system refuses two things the direction named: the dark hero over a grid of 
 A paper-and-ink neutral ladder (all neutrals share a faint cool hue near 286°) plus a single saturated indigo. Every role is defined twice, once per theme, as RGB channels on `:root` and `:root[data-theme='dark']`, and used as `rgb(var(--role))` so that alpha variants (`bg-paper/90`) and both themes come from the same source.
 
 ### Primary
-- **Resume Indigo** (accent, `rgb(58 62 201)`; dark theme `rgb(160 166 255)`): key figures inside text (rendered as `mark`, 600 weight, tabular), inline links in prose, the lit base pair on the helix, the solid button's hover fill, the "View details" and close-button hover colour, text selection, and the focus ring. Measured contrast on paper is about 7.5:1 in light and well above AA in dark.
+- **Resume Indigo** (accent, `rgb(58 62 201)`; dark theme `rgb(160 166 255)`): key figures inside text (rendered as `mark`, 600 weight, tabular), inline links in prose, the solid button's hover fill, the "View details" and close-button hover colour, text selection, and the focus ring. Measured contrast on paper is about 7.5:1 in light and well above AA in dark.
 
 ### Neutral
 - **Paper** (paper, `rgb(252 252 251)`; dark `rgb(11 11 12)`): page ground, line-button fill, dialog surface, the translucent nav bar (90% alpha).
@@ -200,7 +200,7 @@ A paper-and-ink neutral ladder (all neutrals share a faint cool hue near 286°) 
 - **Ink** (ink, `rgb(20 20 22)`; dark `rgb(244 244 245)`): headings, names, `strong`, active tab and its underline, the solid button fill.
 
 ### Named Rules
-**The Figure Rule.** At rest, indigo appears only on figures and inline links. Everything else that turns indigo does so because a pointer or keyboard touched it: hover, focus ring, selection, the lit base pair. No heading, icon, border or background is indigo at rest.
+**The Figure Rule.** At rest, indigo appears only on figures and inline links. Everything else that turns indigo does so because a pointer or keyboard touched it: hover, focus ring, selection. No heading, icon, border or background is indigo at rest.
 
 **The Two-Step Surface Rule.** There are exactly two surfaces, paper and card, and they differ by one quiet step. No tinted panels, no gradient fills, no second hue.
 
@@ -241,7 +241,7 @@ A single-page app routed by URL hash: five tabs (Overview, Experience, Projects,
 - **Label-column sections:** from 768px, a two-column grid with a 10rem label column and a 2.5rem gap; from 1024px, 12rem and 3rem. Labels stick at 8rem from the top. Below 768px the label stacks above the content with a 1.5rem gap. Sections pad 48px vertically (64px from 768px), and every section but the first opens with a 1px hairline.
 - **Measures:** summary 44rem, hero thesis 30rem, award text 42rem.
 - **Fixed chrome:** a 56px nav bar; under 768px a 44px scrollable tab strip sits beneath it, so content is offset 6.25rem on phones and 3.5rem on desktop.
-- **Hero:** on desktop a full-height (`100svh`) band, text in a 40rem left column (name, role, thesis, Currently row, actions) with the helix canvas covering the whole band behind it, masked transparent from the left edge to 14% and fully opaque from 54%. On phones the order is intro, actions, helix band (40svh, at least 16rem, bleeding through the gutters, faded top and bottom), then the Currently row.
+- **Hero:** on desktop a full-height (`100svh`) band, text in a 40rem left column (name, role, thesis, Currently row, actions) with the Spline scene in the right 72% of the band, masked transparent at its left edge and fully opaque from 38%. Hero, nav and content share one left-anchored frame (`--pad: clamp(1.5rem, 4.5vw, 5rem)`, content capped at 96rem) so the text sits at the browser's left margin on wide screens. On phones the order is intro, actions, scene band (44svh, at least 17rem, bleeding through the gutters, faded top and bottom), then the Currently row.
 - **Projects grid:** one column, two from 768px, a six-column grid from 1024px where featured cards span three (two up) and the rest span two (three up); a trailing pair spans three each. Gap 20px.
 - **Experience:** wide cards stacked 24px apart, photo and text side by side at 5fr / 7fr from 768px.
 - **Breakpoints:** 640px (contact rows go two-column), 768px, 1024px.
@@ -251,14 +251,13 @@ A single-page app routed by URL hash: five tabs (Overview, Experience, Projects,
 
 ## Elevation & Depth
 
-Flat by default. Surfaces are separated by tone (paper against card) and 1px hairlines, not shadows. Depth appears only as a response to the pointer, and in one place as an actual material: the chrome helix, rendered with physically based lighting, is the only object on the site with real volume.
+Flat by default. Surfaces are separated by tone (paper against card) and 1px hairlines, not shadows. Depth appears only as a response to the pointer, and in one place as an actual object: the Spline DNA scene in the hero is the only thing on the site with real volume.
 
 ### Shadow Vocabulary
 - **Card lift** (`box-shadow: 0 12px 32px -18px rgb(0 0 0 / 0.25)`): appears on card hover together with a 2px rise and a stronger border.
 - **Active tab rule** (`box-shadow: inset 0 -2px 0 rgb(var(--ink))`): a 2px ink line along the nav's bottom edge under the current tab. A line, not elevation.
 - **Translucent chrome:** the nav bar is paper at 90% with a 12px backdrop blur; the dialog close button is paper at 80% with an 8px blur.
 - **Dialog backdrop:** `rgb(0 0 0 / 0.45)` with a 4px backdrop blur; the dialog itself carries no shadow.
-- **Hero grain:** an SVG fractal-noise layer over the hero at 7% opacity (multiply) in light, 9% (screen) in dark.
 
 ### Named Rules
 **The Flat Until Touched Rule.** Nothing casts a shadow at rest. A shadow is the card's answer to hover, and it goes away with the pointer.
@@ -316,17 +315,16 @@ The full resume entry, one click from any card.
 - **Awards:** rows between hairlines with title in 600 ink, detail in muted after " · ", and the date in tabular muted on the right.
 - **Publications:** a 2.75rem tabular muted `[tag]` column, then the citation with its links.
 
-### Chrome Helix (signature)
-A WebGL double helix of liquid chrome on a transparent canvas, so it sits on either theme's paper.
-- **Material:** physical metal (metalness 1, roughness 0.34, clearcoat 0.6), base colour `#e2e2e8`, with a soft blurred-blob texture as both bump and roughness map so it reads as poured metal rather than a plastic tube. ACES filmic tone mapping at 1.05 exposure.
-- **Light:** reflections come from a baked studio environment of softboxes on near-black (an overhead strip, a key strip at left, a rim strip at right, a floor bounce and a back fill) plus one white key light.
-- **Form:** two tube backbones and spindle-shaped base pairs that swell toward one end, like drops poured between the strands.
-- **Interaction:** drag to turn, with inertia and an elastic return; a gentle parallax follows the mouse. The base pair under the pointer lights indigo (its neighbours at about half), then fades back to chrome.
-- **Motion:** spins in fast on load and settles to a slow idle turn; the canvas fades in over 1200ms once its first frame is drawn. Rendering pauses off screen and when nothing is moving.
-- **Respect:** vertical scrolling passes through on touch, the text column ignores the pointer except for its buttons, reduced motion leaves the helix at rest, and without WebGL the hero stands as type alone.
+### Spline DNA hero (signature)
+The owner's Spline scene (`@splinetool/viewer` 1.0.9, scene `GinCz5XdizMHBrvQ`), chosen over a self-built three.js helix.
+- **Ground:** the hero is pure black in both themes and scopes dark tokens (`.hero`); a `contrast(1.2)` filter on the viewer takes the scene's own charcoal ground (rgb 19) to black, so scene and hero meet with no edge.
+- **Nav:** while the hero sits under it, the nav takes the same dark tokens (`.on-dark`) and melts into the black; past the hero it returns to the theme's paper.
+- **Interaction:** drag orbits the scene (Spline's own control). The wheel always scrolls the page; it is caught on the wrapper and never reaches the scene's zoom.
+- **Phones:** the scene frames by height, so a narrow box would crop the helix; the viewer is rendered 230% wide and scaled to 0.6 to show the whole helix in the band.
+- **Badge:** the "Built with Spline" badge is hidden for the demo (`HIDE_SPLINE_BADGE` in App.tsx). Restore it, or credit Spline in the footer, before the public launch.
 
 ### Motion
-- **Curve:** expo-out, `cubic-bezier(0.16, 1, 0.3, 1)`, for entrances, card lifts, photo scale, the dialog and the helix fade.
+- **Curve:** expo-out, `cubic-bezier(0.16, 1, 0.3, 1)`, for entrances, card lifts, photo scale and the dialog.
 - **Hero entrance:** text rises 14px from an 8px blur over 1100ms, staggered at 0, 120 and 160ms. This is the site's only entrance; sections do not fade in on scroll.
 - **State changes:** 160ms ease for colour and transform; the theme switch crossfades the page colours over 240ms.
 - **Reduced motion:** smooth scrolling, the entrance, the dialog animation, the card lift and the photo transitions are all turned off.
@@ -340,7 +338,7 @@ A WebGL double helix of liquid chrome on a transparent canvas, so it sits on eit
 - **Do** separate sections, card frames and list rows with 1px hairlines.
 - **Do** keep card photographs grayscale at rest and let them take colour on hover.
 - **Do** put dates and periods in muted tabular numerals on the edge opposite their title.
-- **Do** honour reduced motion: no entrance, no dialog animation, no lifts, and a resting helix.
+- **Do** honour reduced motion: no entrance, no dialog animation, no lifts.
 
 ### Don't:
 - **Don't** put indigo on headings, icons, borders or backgrounds at rest; it belongs to figures, prose links and interaction responses.
@@ -349,5 +347,5 @@ A WebGL double helix of liquid chrome on a transparent canvas, so it sits on eit
 - **Don't** use weight 900 below page-title level.
 - **Don't** add scroll-triggered fade-ins; the hero entrance is the only one.
 - **Don't** square off buttons or chips, or round cards past 12px.
-- **Don't** let the helix capture the pointer over the text column or block vertical scrolling on touch.
+- **Don't** let the Spline scene capture the wheel, the pointer over the text column, or vertical scrolling on touch.
 - **Don't** set section names as small kickers above headings; they belong in the label column.

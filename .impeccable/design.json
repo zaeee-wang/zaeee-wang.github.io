@@ -372,7 +372,7 @@
       {
         "name": "ease-expo-out",
         "value": "cubic-bezier(0.16, 1, 0.3, 1)",
-        "purpose": "Entrances, card lift, photo scale, dialog open, helix fade-in."
+        "purpose": "Entrances, card lift, photo scale, dialog open."
       },
       {
         "name": "state",
@@ -408,16 +408,6 @@
         "name": "dialog-in",
         "value": "420ms cubic-bezier(0.16, 1, 0.3, 1); from opacity 0, translateY(16px) scale(0.985)",
         "purpose": "Detail dialog open."
-      },
-      {
-        "name": "helix-fade",
-        "value": "opacity 1200ms cubic-bezier(0.16, 1, 0.3, 1)",
-        "purpose": "Canvas appears once its first frame renders."
-      },
-      {
-        "name": "helix-dynamics",
-        "value": "spin-in velocity 3.2 rad/s decaying to 0.2 rad/s idle; drag inertia; attitude returns x0.96 per frame; base-pair heat 1 (neighbours 0.55) decaying x0.95 per frame",
-        "purpose": "Chrome helix interaction. Reduced motion: velocity and idle 0."
       }
     ],
     "breakpoints": [
@@ -495,7 +485,7 @@
   ],
   "narrative": {
     "northStar": "Paper and Chrome",
-    "overview": "The site is the resume set as a web page: paper-white ground, ink-black type, gray secondary lines, a label column on the left and the content on the right, hairline rules between sections, bold key phrases and accent-coloured key figures. One object breaks the flatness. On the overview, a liquid-chrome DNA helix, lit by a studio softbox and drawn on a transparent canvas, runs diagonally across the right two thirds of the first viewport and turns under the visitor's hand. Everything else stays document-flat so that the helix is the only thing with weight.\n\nDensity is resume density: compact meta lines in muted gray, tabular dates set against their titles, short dash-led bullet lists. Cards are brief (period, title, one line, one or two figures, a tag line) and the full resume entry is one click away in a native dialog. Colour is withheld: photographs are grayscale until a card is hovered, and indigo is kept for the figures and links a reader is meant to find.\n\nThe system refuses two things the direction named: the dark hero over a grid of identical cards, and a raw resume dump with no hierarchy.",
+    "overview": "The site is the resume set as a web page: paper-white ground, ink-black type, gray secondary lines, a label column on the left and the content on the right, hairline rules between sections, bold key phrases and accent-coloured key figures. One object breaks the flatness. The overview opens on a black hero, in both themes, where the owner's Spline scene (a grainy, X-ray-like DNA helix) fills the right of the first viewport and turns under the visitor's hand. Everything else stays document-flat so that the scene is the only thing with weight.\n\nDensity is resume density: compact meta lines in muted gray, tabular dates set against their titles, short dash-led bullet lists. Cards are brief (period, title, one line, one or two figures, a tag line) and the full resume entry is one click away in a native dialog. Colour is withheld: photographs are grayscale until a card is hovered, and indigo is kept for the figures and links a reader is meant to find.\n\nThe system refuses two things the direction named: the dark hero over a grid of identical cards, and a raw resume dump with no hierarchy.",
     "keyCharacteristics": [
       "Two materials only: flat paper surfaces with 1px hairlines, and one physically lit chrome object.",
       "Near-neutral palette with a faint cool cast, one indigo accent, a full light and dark mapping.",
@@ -547,7 +537,7 @@
       "Do separate sections, card frames and list rows with 1px hairlines.",
       "Do keep card photographs grayscale at rest and let them take colour on hover.",
       "Do put dates and periods in muted tabular numerals on the edge opposite their title.",
-      "Do honour reduced motion: no entrance, no dialog animation, no lifts, and a resting helix."
+      "Do honour reduced motion: no entrance, no dialog animation, no lifts."
     ],
     "donts": [
       "Don't put indigo on headings, icons, borders or backgrounds at rest; it belongs to figures, prose links and interaction responses.",
@@ -556,7 +546,7 @@
       "Don't use weight 900 below page-title level.",
       "Don't add scroll-triggered fade-ins; the hero entrance is the only one.",
       "Don't square off buttons or chips, or round cards past 12px.",
-      "Don't let the helix capture the pointer over the text column or block vertical scrolling on touch.",
+      "Don't let the Spline scene capture the wheel, the pointer over the text column, or vertical scrolling on touch.",
       "Don't set section names as small kickers above headings; they belong in the label column."
     ]
   }

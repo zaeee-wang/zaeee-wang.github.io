@@ -29,7 +29,7 @@
           l = localStorage.getItem('portfolio-lang')
         } catch (e) {}
         d.dataset.theme = t === 'light' || t === 'dark' ? t : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
-        d.lang = l === 'en' || l === 'ko' ? l : (navigator.language || '').toLowerCase().indexOf('ko') === 0 ? 'ko' : 'en'
+        d.lang = l === 'ko' ? 'ko' : 'en' // English unless the visitor picked Korean
       })()
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
