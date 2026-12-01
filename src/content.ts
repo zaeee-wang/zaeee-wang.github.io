@@ -60,7 +60,6 @@ export const ui = {
     leadership: { en: 'Leadership & Activities', ko: '리더십 및 활동' },
     contact: { en: 'Contact', ko: '연락처' },
   },
-  photoCredit: { en: 'Photographs from Unsplash by', ko: '사진 출처 Unsplash:' },
 }
 
 export const header = {

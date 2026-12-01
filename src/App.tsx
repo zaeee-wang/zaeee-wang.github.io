@@ -45,6 +45,7 @@ const tabFromHash = (): Tab | null => {
   return (TABS as readonly string[]).includes(h) ? (h as Tab) : (ALIAS[h] ?? null)
 }
 
+// credits.json maps slugs to files and keeps each photo's Unsplash source (attribution optional under the Unsplash License)
 const photos = new Map(credits.map((p) => [p.slug, p]))
 const imgSrc = (slug?: string) => {
   const p = slug ? photos.get(slug) : undefined
@@ -740,20 +741,7 @@ export default function App() {
               </li>
             </ul>
           </div>
-          <div className="flex flex-col gap-3 border-t border-rule py-6 text-[0.8125rem] text-muted md:flex-row md:justify-between md:gap-10">
-            <p className="shrink-0">© 2026 Jae Wang Lee</p>
-            <p className="md:text-right">
-              {t(ui.photoCredit)}{' '}
-              {credits.map((p, i) => (
-                <Fragment key={p.slug}>
-                  {i > 0 && ', '}
-                  <a className="link" href={p.photoUrl} target="_blank" rel="noopener noreferrer">
-                    {p.photographer}
-                  </a>
-                </Fragment>
-              ))}
-            </p>
-          </div>
+          <p className="border-t border-rule py-6 text-[0.8125rem] text-muted">© 2026 Jae Wang Lee</p>
         </footer>
 
         <Detail entry={active} onClose={() => setActive(null)} />
