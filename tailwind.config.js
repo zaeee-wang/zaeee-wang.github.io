@@ -1,11 +1,18 @@
 /** @type {import('tailwindcss').Config} */
+const token = (name) => `rgb(var(--${name}) / <alpha-value>)`
+
 export default {
   content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
   theme: {
     extend: {
-      fontFamily: {
-        sans: ['Inter', '"Noto Sans KR"', 'sans-serif'],
-        korean: ['"Noto Sans KR"', 'sans-serif'],
+      colors: {
+        paper: token('paper'),
+        ink: token('ink'),
+        text: token('text'),
+        muted: token('muted'),
+        rule: token('rule'),
+        'rule-strong': token('rule-strong'),
+        accent: token('accent'),
       },
     },
   },

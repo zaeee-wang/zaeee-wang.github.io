@@ -1,16 +1,43 @@
 <!doctype html>
-<html lang="ko">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Jae Wang Lee · LLM agents &amp; ML systems</title>
+    <meta
+      name="description"
+      content="Jae Wang Lee builds LLM agents in which deterministic code, not the model, computes values and enforces constraints, with evaluation harnesses that make failures measurable."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Jae Wang Lee · LLM agents &amp; ML systems" />
+    <meta
+      property="og:description"
+      content="First-author arXiv preprint on silent PHI access by medical AI agents (374,000 agent trials), smart-city video analytics, and LLM serving on A100/H100."
+    />
+    <meta property="og:url" content="https://zaeee-wang.github.io/" />
+    <meta property="og:image" content="https://zaeee-wang.github.io/og.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="theme-color" content="#fcfcfb" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#0b0b0c" media="(prefers-color-scheme: dark)" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script>
+      // set theme and language before first paint (no flash)
+      ;(function () {
+        var d = document.documentElement, t, l
+        try {
+          t = localStorage.getItem('portfolio-theme-preference')
+          l = localStorage.getItem('portfolio-lang')
+        } catch (e) {}
+        d.dataset.theme = t === 'light' || t === 'dark' ? t : matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light'
+        d.lang = l === 'en' || l === 'ko' ? l : (navigator.language || '').toLowerCase().indexOf('ko') === 0 ? 'ko' : 'en'
+      })()
+    </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap"
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Noto+Sans+KR:wght@400;500;700;900&display=swap"
       rel="stylesheet"
     />
-    <title>Jaewang Lee | Portfolio</title>
   </head>
   <body>
     <div id="root"></div>
