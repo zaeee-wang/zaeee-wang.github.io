@@ -109,14 +109,20 @@ function Spline({ className }: { className: string }) {
     }
     el.addEventListener('wheel', onWheel, { capture: true, passive: false })
 
-    // the badge lives in the viewer's open shadow root and appears once the scene has loaded
+    // The badge lives in the viewer's open shadow root, and Spline re-sets its inline display when the
+    // scene finishes loading; an !important rule inside the shadow root outranks that whenever it lands.
     let tries = 0
     const badge = HIDE_SPLINE_BADGE
       ? window.setInterval(() => {
-          const logo = el.querySelector('spline-viewer')?.shadowRoot?.querySelector<HTMLElement>('#logo')
-          if (logo) logo.style.display = 'none'
-          if (logo || ++tries > 80) window.clearInterval(badge)
-        }, 250)
+          const root = el.querySelector('spline-viewer')?.shadowRoot
+          if (root && !root.querySelector('style[data-hide-badge]')) {
+            const css = document.createElement('style')
+            css.dataset.hideBadge = ''
+            css.textContent = '#logo { display: none !important; }'
+            root.appendChild(css)
+          }
+          if (root || ++tries > 240) window.clearInterval(badge)
+        }, 100)
       : 0
     return () => {
       el.removeEventListener('wheel', onWheel, { capture: true })
