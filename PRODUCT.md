@@ -46,7 +46,7 @@ Builds LLM agents in which deterministic code, not the model, computes values an
 ## Evidence on Hand
 
 - The resume PDF (8 pages) is the complete fact sheet: experience, 13 projects, 2 other projects, skills, publications, awards, training, leadership.
-- arXiv:2611.02319 (first author). Poster at Ajou SOFTCON 2026-2 (to be presented).
+- arXiv:2611.02319 (first author). Poster at Ajou SOFTCON 2026-2, 2nd prize (Self-Directed Research track).
 - GitHub repositories: MARSDatathon, CoffeeRecipe, IIT_DroneLearning, OnGuard, SignUP (from the previous site), all under github.com/zaeee-wang.
 - No testimonials, logos, or client quotes exist; do not invent any. Results not yet public (osteoporosis external validation) stay unstated.
 

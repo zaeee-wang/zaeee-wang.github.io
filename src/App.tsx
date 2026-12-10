@@ -581,9 +581,18 @@ export default function App() {
           {tab === 'overview' && (
             <>
               <Section label={ui.sections.summary}>
-                <p className="max-w-[44rem] text-[1.125rem] leading-[1.65] text-ink md:text-[1.3125rem] md:leading-[1.6]">
-                  {rich(t(summary))}
+                <p className="max-w-[44rem] text-[1.125rem] leading-[1.65] text-ink md:text-[1.25rem] md:leading-[1.6]">
+                  {rich(t(summary.lead))}
                 </p>
+                {/* the four facts a reader should keep, one per line instead of one long sentence */}
+                <dl className="mt-8 max-w-[44rem] divide-y divide-rule border-y border-rule">
+                  {summary.points.map((p) => (
+                    <div key={p.label.en} className="grid gap-1 py-3.5 sm:grid-cols-[6.5rem_minmax(0,1fr)] sm:gap-6">
+                      <dt className="text-[0.9375rem] font-semibold text-ink">{t(p.label)}</dt>
+                      <dd>{rich(t(p.text))}</dd>
+                    </div>
+                  ))}
+                </dl>
                 <dl className="mt-10 grid max-w-[44rem] gap-x-6 gap-y-3 text-[0.9375rem] sm:grid-cols-[8rem_minmax(0,1fr)]">
                   {header.rows
                     .filter((r) => r.label.en === 'Contact' || r.label.en === 'Online')
